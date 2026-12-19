@@ -1,7 +1,7 @@
 # Mora for Claude
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
-[![Version](https://img.shields.io/badge/version-0.16.15-green.svg)](./CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-0.16.16-green.svg)](./CHANGELOG.md)
 [![Skills](https://img.shields.io/badge/skills-16-blueviolet.svg)](#skills)
 [![Mora AI MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/io.github.Mora-AI-Content-Studio/mora/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Mora-AI-Content-Studio/mora)
 
@@ -78,7 +78,7 @@ it by name.
 | [Setup](skills/mora-mcp-setup/SKILL.md)                                  | `/mora:mora-mcp-setup`                 | First connection, a first report and what to ask                           |
 | [Ad library research](skills/ad-library-research/SKILL.md)               | `/mora:ad-library-research`            | What a brand or niche runs now, its hooks and offers, and a board of picks |
 | [Ad account check](skills/ad-account-check/SKILL.md)                     | `/mora:ad-account-check`               | Account health, tired ads and what carries a campaign                      |
-| [Daily check](skills/daily-check/SKILL.md)                               | `/mora:daily-check`                    | Yesterday against the week, stopped delivery, possible tracking breaks     |
+| [Daily check](skills/daily-check/SKILL.md)                               | `/mora:daily-check`                    | Dawn's review and waiting changes, then yesterday against the week        |
 | [Budget pacing](skills/budget-pacing/SKILL.md)                           | `/mora:budget-pacing`                  | Month-to-date spend against budget, and the month-end forecast             |
 | [Weekly briefing](skills/weekly-briefing/SKILL.md)                       | `/mora:weekly-briefing`                | The one thing to fix this week, what's working, what to ignore             |
 | [Client portfolio](skills/client-portfolio/SKILL.md)                     | `/mora:client-portfolio`               | One row per client workspace, with the ones that need attention            |
